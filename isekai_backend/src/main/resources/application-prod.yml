@@ -1,0 +1,6 @@
+# 生产环境可在此覆盖 application.yml（注意不要将真实密钥提交到仓库）
+# 示例：通过环境变量注入
+# spring:
+#   ai:
+#     dashscope:
+#       api-key: ${DASHSCOPE_API_KEY}
